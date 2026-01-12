@@ -1,0 +1,11 @@
+[
+  {
+    "prompt": "Why don't we take the earlier train?",
+    "options": {
+      "A": "That sounds good.",
+      "B": "Because trains are expensive.",
+      "C": "I took a train last month.",
+      "D": "The station is downtown."
+    }
+  }
+]
